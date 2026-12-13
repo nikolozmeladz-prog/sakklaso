@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Classroom</title>
+</head>
+<body>
+
+    <h1>Create Classroom</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Class Name:</label>
+        <input type="text" name="name" required>
+
+        <br><br>
+
+        <label>Class Level:</label>
+        <input type="number" name="level" required>
+
+        <br><br>
+
+        <button type="submit">Create Classroom</button>
+
+    </form>
+
+    <br>
+
+    <a href="{% url 'student_list' %}">Back</a>
+
+</body>
+</html>

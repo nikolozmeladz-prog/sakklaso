@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classroom Students</title>
+</head>
+<body>
+
+    <h1>{{ classroom.name }}</h1>
+
+    <h2>Class Level: {{ classroom.level }}</h2>
+
+    <h3>Students:</h3>
+
+    {% for student in students %}
+
+        <p>
+            {{ student.first_name }}
+            {{ student.last_name }}
+            - {{ student.age }} years old
+        </p>
+
+    {% empty %}
+
+        <p>No students in this classroom.</p>
+
+    {% endfor %}
+
+    <br>
+
+    <a href="{% url 'student_list' %}">Back</a>
+
+</body>
+</html>
